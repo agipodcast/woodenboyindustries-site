@@ -418,7 +418,8 @@ p { text-wrap: pretty; }
     column-gap: 10px;
   }
   .brand { grid-area: brand; margin: 0; min-width: 0; }
-  .apply { grid-area: apply; }
+  .brand span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .apply { grid-area: apply; font-size: 0.8rem; padding: 0 10px; min-height: 40px; }
   .nav-toggle { display: inline-flex; grid-area: menu; }
   .nav-links {
     display: none;
@@ -432,6 +433,16 @@ p { text-wrap: pretty; }
   .nav-links.is-open { display: flex; }
   .nav-links a { padding: 12px 2px; }
   .brand-rest { display: none; }
+}
+@media (max-width: 560px) {
+  .bar {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand menu"
+      "apply apply"
+      "nav nav";
+  }
+  .apply { width: 100%; margin-bottom: 8px; }
 }
 @media (max-width: 900px) {
   .hero-grid, .split, .tiers, .cards, .steps, .foot-grid, .gear-grid { grid-template-columns: 1fr; }
