@@ -78,22 +78,40 @@ p { text-wrap: pretty; }
   box-shadow: 0 0 0 6px #0c0b10;
 }
 
-.placeholder {
-  font-family: var(--mono);
-  font-weight: 700;
-  font-size: 0.86em;
-  letter-spacing: 0;
-  color: #4a2e00;
-  background: #ffe7a3;
-  border: 1px dashed #8a5a00;
-  border-radius: 4px;
-  padding: 0.05em 0.38em;
+.offer-points { margin: 14px 0 0; padding: 0; list-style: none; }
+.offer-points li {
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
 }
-.on-dark .placeholder {
-  color: #1a1204;
-  background: var(--gold);
-  border-color: #fff6d2;
+.tier .actions { margin-top: 16px; }
+
+.gear { background: var(--gold); color: var(--ink); }
+.gear-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(240px, 0.75fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
 }
+.gear-card {
+  background: var(--ink);
+  color: var(--cream);
+  padding: clamp(24px, 3vw, 36px);
+  border: 2px solid var(--ink);
+  box-shadow: 8px 8px 0 #3a2a18;
+}
+.gear-card .kicker { color: var(--gold); }
+.gear-card p:last-child { margin-bottom: 0; color: var(--on-dark-dim); }
+.gear-band { background: var(--gold); color: var(--ink); }
+.gear-band-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding-block: 40px;
+}
+.gear-band h2 { margin-bottom: 8px; }
+.gear-band p { margin: 0; max-width: 38rem; }
 
 .btn {
   display: inline-flex;
@@ -240,7 +258,6 @@ p { text-wrap: pretty; }
   font-weight: 700;
   letter-spacing: 0.14em;
 }
-.plate .placeholder { display: block; width: max-content; max-width: 100%; margin-top: 8px; }
 .mark-frame {
   width: 148px;
   height: 148px;
@@ -392,8 +409,7 @@ p { text-wrap: pretty; }
 .launch-note p { margin: 0; font-weight: 600; }
 .launch-note a { font-weight: 800; }
 
-@media (max-width: 900px) {
-  .hero-grid, .split, .tiers, .cards, .steps, .foot-grid { grid-template-columns: 1fr; }
+@media (max-width: 1180px) {
   .bar {
     display: grid;
     grid-template-columns: 1fr auto auto;
@@ -415,8 +431,12 @@ p { text-wrap: pretty; }
   }
   .nav-links.is-open { display: flex; }
   .nav-links a { padding: 12px 2px; }
-  .tier .who { min-height: 0; }
   .brand-rest { display: none; }
+}
+@media (max-width: 900px) {
+  .hero-grid, .split, .tiers, .cards, .steps, .foot-grid, .gear-grid { grid-template-columns: 1fr; }
+  .gear-band-in { align-items: flex-start; flex-direction: column; }
+  .tier .who { min-height: 0; }
 }
 @media (max-width: 420px) {
   .shell { width: min(var(--max), calc(100% - 28px)); }
