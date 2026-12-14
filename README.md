@@ -2,6 +2,10 @@
 
 Static source for [woodenboyindustriesai.com](https://woodenboyindustriesai.com/).
 
+The public site leads with AI bootcamps for K-12 schools and districts. Offers do not show prices. Copy on the homepage, the bootcamp page, and the Design Lab is draft for Muse to refine. Do not add prices, testimonials, or outcomes.
+
+Do not change DNS or GitHub Pages settings from this repo.
+
 ## Local preview
 
 ```sh
