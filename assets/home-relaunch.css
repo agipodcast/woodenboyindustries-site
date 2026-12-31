@@ -35,3 +35,7 @@ body.wbi-paper{--sheet:#faf9f4;--ink:#18263e;--rule:#cad3dd;--blue:#315a8c;--gol
 @media(max-width:650px){.wbi-paper .working-sheet{padding-top:27px}.decision dl{grid-template-columns:1fr;gap:.1rem}.decision dl div{padding:.4rem 0}}
 .wbi-paper .wbi-mobile-contact{display:none}
 @media(max-width:800px){.wbi-paper .wbi-mobile-contact{display:inline-block;margin-left:auto;white-space:nowrap;font-weight:700;font-size:.85rem}}
+.vibe-coder-badge{display:inline-block;line-height:0;text-decoration:none;max-width:100%}
+.wbi-paper main a.vibe-coder-badge{color:inherit;font-weight:400;text-decoration:none}
+.vibe-coder-badge img{width:clamp(240px,42vw,320px);height:auto;max-width:100%}
+.wbi-paper .vibe-coder-badge:focus-visible{outline:3px solid var(--blue);outline-offset:6px}
